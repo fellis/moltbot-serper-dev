@@ -1,0 +1,25 @@
+{
+  "name": "@openclaw/serper",
+  "version": "0.1.0",
+  "description": "Serper.dev web search plugin for OpenClaw/MoltBot - Google Search API alternative to Brave",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "openclaw": {
+    "extensions": ["./src/index.ts"]
+  },
+  "scripts": {
+    "build": "tsc"
+  },
+  "keywords": ["openclaw", "moltbot", "serper", "search", "google"],
+  "license": "MIT",
+  "dependencies": {
+    "serper": "^1.0.6"
+  },
+  "devDependencies": {
+    "@types/node": "^20.8.0",
+    "typescript": "^5.7.2"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

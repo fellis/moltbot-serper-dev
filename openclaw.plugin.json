@@ -1,0 +1,21 @@
+{
+  "id": "serper",
+  "name": "Serper",
+  "description": "Google Search via Serper.dev API - alternative to Brave Search",
+  "version": "0.1.0",
+  "entry": "src/index.ts",
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "apiKey": {
+        "type": ["string", "null"],
+        "default": null
+      },
+      "maxResults": {
+        "type": "number",
+        "default": 10
+      }
+    }
+  }
+}
